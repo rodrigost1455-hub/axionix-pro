@@ -23,6 +23,7 @@ export default function Home() {
         <span className="font-bold text-xl tracking-tight bg-gradient-to-r from-white via-white to-cyan-400 bg-clip-text text-transparent">Axionix</span>
         <ul className="hidden md:flex gap-8 text-sm text-slate-400 font-medium" style={{ listStyle: "none" }}>
           <li><a href="#features" className="hover:text-white transition-colors">Plataforma</a></li>
+          <li><a href="/energy" className="hover:text-white transition-colors">Energy</a></li>
           <li><a href="#team" className="hover:text-white transition-colors">Expertos</a></li>
           <li><a href="#contact" className="hover:text-white transition-colors">Contacto</a></li>
         </ul>
@@ -90,6 +91,22 @@ export default function Home() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section id="divisions" className="py-24 px-6">
+        <div className="max-w-5xl mx-auto">
+          <p className="text-xs font-semibold tracking-[.15em] uppercase text-cyan-400 mb-4 text-center">Ecosistema</p>
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tighter mb-12 text-center">Divisiones Axionix</h2>
+          <a href="/energy" className="group block bg-white/[.04] hover:bg-white/[.07] border border-white/[.08] hover:border-green-400/40 rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1">
+            <div className="flex items-center justify-between gap-6">
+              <div>
+                <h3 className="font-bold text-xl text-white mb-1">Axionix <span className="text-green-400">Energy</span></h3>
+                <p className="text-slate-400 text-sm leading-relaxed max-w-xl">Instalación, reparación y mantenimiento de paneles solares para hogares, negocios e industria. Hecho por ingenieros duranguenses.</p>
+              </div>
+              <ArrowRight className="w-5 h-5 text-slate-500 group-hover:text-green-400 transition-colors shrink-0" />
+            </div>
+          </a>
         </div>
       </section>
 

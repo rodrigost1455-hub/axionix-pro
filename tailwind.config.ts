@@ -11,6 +11,11 @@ const config: Config = {
     extend: {
       colors: {
         navy: "#0F172A",
+        energy: {
+          bg: "#03120a",
+          surface: "#07230f",
+          lime: "#63ff35",
+        },
         blue: { DEFAULT: "#2563EB" },
         cyan: { DEFAULT: "#06B6D4" },
       },
